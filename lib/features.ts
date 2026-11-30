@@ -37,9 +37,24 @@ export const AREAS: Area[] = [
         where: "All",
       },
       {
-        name: "Smart playlists",
-        what: "Most played, Recently added, Recently played, Lossless and more, kept up to date.",
+        name: "Smart playlists & builder",
+        what: "Most played, Recently added, Recently played, Lossless and custom rule-based smart playlists.",
         where: "All",
+      },
+      {
+        name: "Lossless check",
+        what: "Inspects spectral frequency cutoffs to spot fake or upsampled FLAC files.",
+        where: "Native apps",
+      },
+      {
+        name: "ReplayGain scanner",
+        what: "Measures and writes track/album loudness tags across your local library.",
+        where: "Native apps",
+      },
+      {
+        name: "Batch lyrics downloader",
+        what: "Fetches synced .lrc sidecar files for your library in one batch.",
+        where: "Native apps",
       },
       {
         name: "Duplicate finder",
@@ -134,6 +149,21 @@ export const AREAS: Area[] = [
         where: "Native apps · matching timed lyrics required",
       },
       {
+        name: "OpenSubsonic & Navidrome",
+        what: "Connect your own Subsonic-compatible music server to stream and browse your collection anywhere.",
+        where: "All",
+      },
+      {
+        name: "Jellyfin",
+        what: "Stream your self-hosted Jellyfin music library right alongside local files and YouTube Music.",
+        where: "All",
+      },
+      {
+        name: "Internet radio",
+        what: "Browse and play live internet radio stations from around the world.",
+        where: "All",
+      },
+      {
         name: "Spotify Canvas",
         what: "The looping video Spotify shows with a song, in Video mode.",
         where: "All",
@@ -205,6 +235,16 @@ export const AREAS: Area[] = [
     icon: "equalizer",
     features: [
       {
+        name: "Audio Lab",
+        what: "All-in-one visual DSP studio combining parametric EQ, AutoEQ, crossfeed and room correction.",
+        where: "All",
+      },
+      {
+        name: "Device audio profiles",
+        what: "Automatically switches EQ and DSP presets whenever you plug in or connect a specific headphone or DAC.",
+        where: "Native apps",
+      },
+      {
         name: "Equalizer",
         what: "Bands and presets of your own.",
         where: "All",
@@ -262,6 +302,31 @@ export const AREAS: Area[] = [
         where: "All",
       },
       {
+        name: "Riflay Connect",
+        what: "Control playback remotely or turn another desktop/phone into a synced receiver.",
+        where: "All",
+      },
+      {
+        name: "Karaoke & Vocal Remover",
+        what: "Real-time stem separation to lower or mute vocals while you sing along.",
+        where: "Native apps",
+      },
+      {
+        name: "A-B loop",
+        what: "Mark any section of a track to loop seamlessly for practice or study.",
+        where: "All",
+      },
+      {
+        name: "Music alarm",
+        what: "Wake up gently to your favorite song or playlist with gradual fade-in.",
+        where: "Android",
+      },
+      {
+        name: "Car Mode & Android Auto",
+        what: "Large distraction-free driving controls plus full Android Auto head-unit integration.",
+        where: "Android",
+      },
+      {
         name: "Casting",
         what: "To TVs, speakers and receivers with DLNA or AirPlay.",
         where: "Computers, phones",
@@ -297,6 +362,11 @@ export const AREAS: Area[] = [
         name: "Your own lyrics",
         what: "Use an .lrc file or the song's embedded lyrics, or edit them.",
         where: "All",
+      },
+      {
+        name: "Floating & Lock Screen lyrics",
+        what: "Keep synced lyrics floating over other apps or displayed cleanly over the lock screen.",
+        where: "Android",
       },
       {
         name: "Live Chords & Diagrams",
@@ -437,8 +507,8 @@ export const AREAS: Area[] = [
         where: "All",
       },
       {
-        name: "Riflay CLI",
-        what: "Control the desktop player from a terminal or an AI agent, with JSON output.",
+        name: "Riflay CLI & TUI",
+        what: "Control the player from a terminal or AI agent (JSON output), or browse and play in the fast Rust TUI.",
         where: "Computers",
       },
       {
