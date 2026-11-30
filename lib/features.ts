@@ -27,6 +27,11 @@ export const AREAS: Area[] = [
         where: "All",
       },
       {
+        name: "Local File Explorer & Auto-Scan",
+        what: "Browse device music by folder with breadcrumbs, add folders, or auto-scan every permitted music directory in one tap.",
+        where: "All",
+      },
+      {
         name: "Folder watching",
         what: "Songs added to or removed from your music folders show up on their own.",
         where: "All",
@@ -104,9 +109,9 @@ export const AREAS: Area[] = [
         where: "Native apps",
       },
       {
-        name: "Spotify playback",
-        what: "Plays your Spotify playlists and albums from Spotify itself, with your own Premium account (experimental).",
-        where: "Windows",
+        name: "Spotify library & playback",
+        what: "Sign in to Spotify to see your Liked Songs and playlists right inside Your Library and play them directly across every platform.",
+        where: "All",
       },
       {
         name: "Music videos",
@@ -262,8 +267,13 @@ export const AREAS: Area[] = [
         where: "Computers, phones",
       },
       {
-        name: "Listen together",
-        what: "Friends play along in sync over Wi-Fi or the internet, with room chat, encrypted internet rooms and QR joining.",
+        name: "Listen together & Tebak Lagu",
+        what: "Listen in sync over Wi-Fi or the internet with room chat, plus a multiplayer song-guessing game (1s › 10s › 30s › Full) drawn fairly from everyone's libraries.",
+        where: "All",
+      },
+      {
+        name: "Music Gacha",
+        what: "Roll the dice on a 20-space board to discover random tracks across your library, playlists and YouTube Music, with automatic follow-up playback.",
         where: "All",
       },
     ],
@@ -289,8 +299,13 @@ export const AREAS: Area[] = [
         where: "All",
       },
       {
-        name: "Lyric cards",
-        what: "Pick lines and share them as a picture.",
+        name: "Live Chords & Diagrams",
+        what: "Auto-detected chords over synced lyrics for both local and streamed songs, with live transpose/capo and interactive Guitar & Piano chord diagrams.",
+        where: "All",
+      },
+      {
+        name: "Lyric cards & Poster Studio",
+        what: "Share lyric cards or craft music posters with on-device subject cutout, zoom mode and accurate layer depth.",
         where: "All",
       },
     ],
@@ -348,8 +363,8 @@ export const AREAS: Area[] = [
         where: "All",
       },
       {
-        name: "Layout",
-        what: "Phone tab bar styles, desktop bar styles, corners, density, cover size and motion.",
+        name: "Layout & App Icons",
+        what: "9 phone bottom bar styles with fluid drag-scrubbing, desktop bar styles, corners, density, and a visual preview picker for 8 launcher icons.",
         where: "All",
       },
       {

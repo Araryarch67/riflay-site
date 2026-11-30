@@ -497,11 +497,19 @@ html[data-os="ios"] .filter-chip[data-os="ios"] {
   position: sticky;
   top: 0;
   z-index: 40;
-  background: var(--md-surface);
-  transition: background-color var(--dur-medium) var(--ease-standard);
+  background: color-mix(in oklch, var(--md-surface) 92%, transparent);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid transparent;
+  transition:
+    background-color var(--dur-medium) var(--ease-standard),
+    border-color var(--dur-medium) var(--ease-standard),
+    box-shadow var(--dur-medium) var(--ease-standard);
 }
 .top-app-bar.is-scrolled {
-  background: var(--md-surface-container);
+  background: color-mix(in oklch, var(--md-surface-container) 88%, transparent);
+  border-bottom-color: color-mix(in oklch, var(--md-outline-variant) 55%, transparent);
+  box-shadow: 0 2px 12px oklch(0 0 0 / 0.08);
 }
 .top-app-bar__inner {
   max-width: var(--maxw);
@@ -509,7 +517,7 @@ html[data-os="ios"] .filter-chip[data-os="ios"] {
   height: 64px;
   display: flex;
   align-items: center;
-  gap: 4px;
+  gap: 6px;
   padding: 0 var(--gutter);
 }
 .brand {
@@ -519,7 +527,8 @@ html[data-os="ios"] .filter-chip[data-os="ios"] {
   text-decoration: none;
   color: var(--md-on-surface);
   margin-right: auto;
-  border-radius: var(--shape-md);
+  border-radius: var(--shape-full);
+  padding: 4px 8px 4px 4px;
 }
 .brand__logo {
   width: 32px;
@@ -527,8 +536,8 @@ html[data-os="ios"] .filter-chip[data-os="ios"] {
 }
 .brand__name {
   font-size: 22px;
-  font-weight: 500;
-  letter-spacing: 0;
+  font-weight: 600;
+  letter-spacing: -0.01em;
 }
 .top-nav {
   display: flex;
@@ -541,19 +550,28 @@ html[data-os="ios"] .filter-chip[data-os="ios"] {
   font: 500 14px/20px var(--font);
   padding: 10px 16px;
   border-radius: var(--shape-full);
+  transition:
+    background-color var(--dur-short) var(--ease-standard),
+    color var(--dur-short) var(--ease-standard);
+}
+.top-nav a:hover {
+  background: var(--md-secondary-container);
+  color: var(--md-on-secondary-container);
 }
 .top-app-bar__actions {
   display: flex;
   align-items: center;
-  gap: 4px;
+  gap: 6px;
 }
 .nav-toggle {
   display: none;
-  margin-left: -8px;
-  margin-right: 4px;
+  margin-left: 2px;
+  margin-right: -6px;
+  background: var(--md-surface-container-high);
+  color: var(--md-on-surface);
 }
 
-/* ---- Navigation drawer ---- */
+/* ---- Navigation drawer (slides from right to match right-aligned mobile button) ---- */
 .scrim {
   position: fixed;
   inset: 0;
@@ -563,25 +581,27 @@ html[data-os="ios"] .filter-chip[data-os="ios"] {
   transition: opacity var(--dur-medium) var(--ease-standard);
 }
 .scrim.is-open {
-  opacity: 0.32;
+  opacity: 0.4;
+  backdrop-filter: blur(4px);
 }
 .drawer {
   position: fixed;
-  inset: 0 auto 0 0;
+  inset: 0 0 0 auto;
   z-index: 61;
   width: min(320px, 86vw);
-  background: var(--md-surface-container-low);
-  border-radius: 0 var(--shape-lg) var(--shape-lg) 0;
-  padding: 12px;
+  background: var(--md-surface-container);
+  border-left: 1px solid color-mix(in oklch, var(--md-outline-variant) 55%, transparent);
+  border-radius: var(--shape-xl) 0 0 var(--shape-xl);
+  padding: 16px 14px;
   display: flex;
   flex-direction: column;
-  gap: 2px;
-  transform: translateX(-100%);
+  gap: 4px;
+  transform: translateX(100%);
   transition: transform var(--dur-long) var(--ease-emph-decel);
 }
 .drawer.is-open {
   transform: none;
-  box-shadow: var(--elev-1);
+  box-shadow: var(--elev-3);
 }
 .drawer__head {
   display: flex;
@@ -592,13 +612,20 @@ html[data-os="ios"] .filter-chip[data-os="ios"] {
 .drawer__item {
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: 14px;
   height: 56px;
-  padding: 0 24px 0 16px;
+  padding: 0 20px 0 18px;
   border-radius: var(--shape-full);
   color: var(--md-on-surface-variant);
   text-decoration: none;
-  font: 500 14px/20px var(--font);
+  font: 500 15px/20px var(--font);
+  transition:
+    background-color var(--dur-short) var(--ease-standard),
+    color var(--dur-short) var(--ease-standard);
+}
+.drawer__item:hover {
+  background: var(--md-secondary-container);
+  color: var(--md-on-secondary-container);
 }
 .divider {
   border: 0;
@@ -2568,6 +2595,40 @@ html[data-os="ios"] .install[data-os="ios"] .install__head::after {
     opacity: 1;
     transform: none;
   }
+}
+
+/* ---- Material 3 Expressive surface & interactive polish ---- */
+.card,
+.catalog__card,
+.install-panel,
+.faq details,
+.story__card {
+  border-radius: var(--shape-xl);
+  border: 1px solid color-mix(in oklch, var(--md-outline-variant) 50%, transparent);
+  transition:
+    background-color var(--dur-short) var(--ease-standard),
+    border-color var(--dur-short) var(--ease-standard),
+    box-shadow var(--dur-medium) var(--ease-emphasized),
+    transform var(--dur-medium) var(--ease-emphasized);
+}
+.card:hover,
+.catalog__card:hover,
+.story__card:hover {
+  border-color: color-mix(in oklch, var(--md-primary) 35%, var(--md-outline-variant));
+  box-shadow: var(--elev-1);
+}
+.btn {
+  transition:
+    background-color var(--dur-short) var(--ease-standard),
+    box-shadow var(--dur-short) var(--ease-standard),
+    transform var(--dur-short) var(--ease-emphasized);
+}
+.btn:active {
+  transform: scale(0.97);
+}
+.filter-chip,
+.assist-chip {
+  border-radius: var(--shape-full);
 }
 
 /* No scrollbars anywhere: the page and every strip still scroll (wheel, touch, keyboard, trackpad), they just

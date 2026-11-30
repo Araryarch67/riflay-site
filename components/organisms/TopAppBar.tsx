@@ -93,17 +93,6 @@ export function TopAppBar() {
         id="top"
       >
         <div className="top-app-bar__inner">
-          <button
-            ref={toggleRef}
-            className="icon-btn nav-toggle"
-            type="button"
-            aria-label="Open navigation"
-            aria-controls="drawer"
-            aria-expanded={drawerOpen}
-            onClick={() => setDrawerOpen(true)}
-          >
-            <Icon name="menu" />
-          </button>
           <a className="brand" href="#top" aria-label="Riflay, back to top">
             <img
               className="brand__logo logo-on-light"
@@ -142,6 +131,17 @@ export function TopAppBar() {
               <GitHubMark />
               GitHub
             </a>
+            <button
+              ref={toggleRef}
+              className="icon-btn nav-toggle"
+              type="button"
+              aria-label="Open navigation"
+              aria-controls="drawer"
+              aria-expanded={drawerOpen}
+              onClick={() => setDrawerOpen(true)}
+            >
+              <Icon name="menu" />
+            </button>
           </div>
         </div>
       </header>
