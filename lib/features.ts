@@ -332,13 +332,23 @@ export const AREAS: Area[] = [
         where: "Computers, phones",
       },
       {
-        name: "Listen together & Tebak Lagu",
-        what: "Listen in sync over Wi-Fi or the internet with room chat, plus a multiplayer song-guessing game (1s › 10s › 30s › Full) drawn fairly from everyone's libraries.",
+        name: "Listen together, Tebak Lagu & Blend",
+        what: "Listen in sync over Wi-Fi or the internet with room chat, multiplayer Tebak Lagu (1s › 10s › 30s › Full), Taste Match compatibility score, and 1-tap Blend playlists.",
         where: "All",
       },
       {
-        name: "Music Gacha",
-        what: "Roll the dice on a 20-space board to discover random tracks across your library, playlists and YouTube Music, with automatic follow-up playback.",
+        name: "Discovery Swipe & Music Gacha",
+        what: "Swipe through chorus previews Tinder-style to build playlists, or roll the dice on a 20-space Gacha board with automatic follow-up playback.",
+        where: "All",
+      },
+      {
+        name: "Smart Queue Sort & Custom Song Tags",
+        what: "Sort upcoming queues by energy ramp-up, wind-down, duration or artist, and tag songs with #coding, #gym or #hujan to filter into instant queues.",
+        where: "All",
+      },
+      {
+        name: "Music Calendar & Blind ABX Test",
+        what: "GitHub-style listening heatmap to replay any past day, plus an audiophile Blind ABX test (lossless vs MP3/AAC/Opus) with exact p-value statistics.",
         where: "All",
       },
     ],
@@ -369,8 +379,13 @@ export const AREAS: Area[] = [
         where: "Android",
       },
       {
-        name: "Live Chords & Diagrams",
-        what: "Auto-detected chords over synced lyrics for both local and streamed songs, with live transpose/capo and interactive Guitar & Piano chord diagrams.",
+        name: "Live Chords, Chord Sheet & Metronome",
+        what: "Auto-detected chords over synced lyrics for local and streamed songs, full-screen auto-scroll Chord Sheet with live transpose/capo, Guitar & Piano diagrams, and a tap-tempo BPM metronome.",
+        where: "All",
+      },
+      {
+        name: "Lyrics Vocab Flashcards",
+        what: "Tap any word in synced lyrics to translate on the spot and save it to your interactive flip-card vocabulary deck.",
         where: "All",
       },
       {
