@@ -1,0 +1,49 @@
+.invite {
+  min-height: 100svh;
+  display: grid;
+  place-items: center;
+  padding: 32px var(--gutter);
+  background: var(--md-surface);
+}
+.invite__card {
+  width: 100%;
+  max-width: 560px;
+  display: grid;
+  justify-items: center;
+  gap: 16px;
+  padding: clamp(28px, 6vw, 48px);
+  text-align: center;
+  background: var(--md-surface-container-low);
+  border-radius: var(--shape-xl);
+}
+.invite__logo {
+  display: inline-flex;
+  border-radius: var(--shape-full);
+}
+.invite__title {
+  margin: 8px 0 0;
+  font-size: clamp(28px, 6vw, 40px);
+  line-height: 1.15;
+  color: var(--md-on-surface);
+}
+.invite__text,
+.invite__hint {
+  margin: 0;
+  max-width: 44ch;
+  color: var(--md-on-surface-variant);
+}
+.invite__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 8px;
+}
+.invite__hint {
+  margin-top: 8px;
+  font-size: 14px;
+}
+.invite .snippet {
+  width: 100%;
+  max-width: 320px;
+}

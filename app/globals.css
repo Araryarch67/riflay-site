@@ -4,6 +4,7 @@
 @import "../components/molecules/PresetDetails.css";
 @import "../components/organisms/MakeItYoursSection.css";
 @import "../components/organisms/StylePicker.css";
+@import "../components/organisms/Invite.css";
 @import "../components/organisms/PresetShowcase.css";
 @import "../components/atoms/Screenshot.css";
 
