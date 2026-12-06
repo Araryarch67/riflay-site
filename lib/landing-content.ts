@@ -17,7 +17,7 @@ export const GALLERY: GalleryShot[] = [
 export const RECOMMENDED: Record<string, string> = {
   windows: "Riflay-windows-x64-setup.exe",
   mac: "Riflay-macos.dmg",
-  linux: "Riflay-linux-x86_64.AppImage",
+  linux: "Riflay-x86_64.AppImage",
   android: "Riflay-android-arm64.apk",
   ios: "Riflay-ios-unsigned.ipa",
 };

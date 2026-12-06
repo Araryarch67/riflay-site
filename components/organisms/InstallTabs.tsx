@@ -106,7 +106,7 @@ const PLATFORMS: Platform[] = [
     checksum: "SHA256SUMS-linux",
     files: [
       {
-        name: "Riflay-linux-x86_64.AppImage",
+        name: "Riflay-x86_64.AppImage",
         label: "AppImage",
         note: "Any distribution",
         primary: true,
@@ -137,8 +137,8 @@ const PLATFORMS: Platform[] = [
         title: "AppImage",
         text: <>Make it executable, then run it.</>,
         code: [
-          "chmod +x Riflay-linux-x86_64.AppImage",
-          "./Riflay-linux-x86_64.AppImage",
+          "chmod +x Riflay-x86_64.AppImage",
+          "./Riflay-x86_64.AppImage",
         ],
       },
       {
